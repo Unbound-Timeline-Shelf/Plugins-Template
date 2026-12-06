@@ -1,5 +1,13 @@
 # Tooling provenance and deliberate comparison
 
+## Synchronization: Contract 1.1.11 (06 December 2026)
+
+Public SDK, exported schemas, and starter contracts synchronized with companion
+revision `8ff86c4`.
+- Updated `API_CONTRACT_VERSION` to `1.1.11`.
+- Synchronized SDK modules (metadata providers, notification stories, appearance bridge).
+- Synchronized capability schemas for manifest and UI validation.
+
 ## Synchronization: Contract 1.1.11 (22 October 2026)
 
 Public SDK, exported schemas, and starter contracts synchronized with companion
